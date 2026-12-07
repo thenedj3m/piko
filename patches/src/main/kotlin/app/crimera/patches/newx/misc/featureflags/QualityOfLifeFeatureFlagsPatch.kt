@@ -29,5 +29,6 @@ val newXQualityOfLifeFeatureFlagsPatch =
             setNewXFeatureFlag("android_x_lite_persistent_bottom_nav_enabled", enabled = false)
             setNewXFeatureFlag("android_home_timeline_status_injections_deeplink_enabled", enabled = false)
             setNewXFeatureFlag("android_home_timeline_status_injections_from_notifications_enabled", enabled = false)
+            setNewXFeatureFlag("android_home_timeline_status_injections_opt_out_setting_enabled", enabled = true)
         }
     }
